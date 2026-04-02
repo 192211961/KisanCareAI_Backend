@@ -1,0 +1,34 @@
+2026-04-01 11:42:51,765 WARNING werkzeug MainThread :  * Debugger is active!
+2026-04-01 11:42:51,769 INFO werkzeug MainThread :  * Debugger PIN: 604-483-927
+2026-04-01 11:45:01,544 INFO werkzeug MainThread : [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.64.150.204:8080
+2026-04-01 11:45:01,544 INFO werkzeug MainThread : [33mPress CTRL+C to quit[0m
+2026-04-01 11:45:01,546 INFO werkzeug MainThread :  * Restarting with stat
+2026-04-01 11:45:02,420 WARNING werkzeug MainThread :  * Debugger is active!
+2026-04-01 11:45:02,424 INFO werkzeug MainThread :  * Debugger PIN: 604-483-927
+2026-04-01 11:45:32,532 INFO werkzeug MainThread : [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.64.150.204:8080
+2026-04-01 11:45:32,532 INFO werkzeug MainThread : [33mPress CTRL+C to quit[0m
+2026-04-01 11:45:32,535 INFO werkzeug MainThread :  * Restarting with stat
+2026-04-01 11:45:33,525 WARNING werkzeug MainThread :  * Debugger is active!
+2026-04-01 11:45:33,525 INFO werkzeug MainThread :  * Debugger PIN: 604-483-927
+2026-04-01 11:51:05,266 INFO werkzeug MainThread : [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.64.150.204:8080
+2026-04-01 11:51:05,267 INFO werkzeug MainThread : [33mPress CTRL+C to quit[0m
+2026-04-01 11:51:05,270 INFO werkzeug MainThread :  * Restarting with stat
+2026-04-01 11:51:06,345 WARNING werkzeug MainThread :  * Debugger is active!
+2026-04-01 11:51:06,351 INFO werkzeug MainThread :  * Debugger PIN: 604-483-927
+2026-04-01 12:02:37,101 INFO werkzeug MainThread : [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.64.150.204:8080
+2026-04-01 12:02:37,101 INFO werkzeug MainThread : [33mPress CTRL+C to quit[0m
+2026-04-01 12:02:37,104 INFO werkzeug MainThread :  * Restarting with stat
+2026-04-01 12:02:38,058 WARNING werkzeug MainThread :  * Debugger is active!
+2026-04-01 12:02:38,063 INFO werkzeug MainThread :  * Debugger PIN: 604-483-927
